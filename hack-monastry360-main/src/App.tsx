@@ -12,6 +12,7 @@ import CalendarPage from "./pages/CalendarPage";
 import ArchivePage from "./pages/ArchivePage";
 import AboutPage from "./pages/AboutPage";
 import NotFound from "./pages/NotFound";
+import Chatbot from "./components/Chatbot";
 import TripsPage from "./pages/TripsPage";
 
 const queryClient = new QueryClient();
@@ -32,10 +33,12 @@ const App = () => (
           <Route path="/calendar" element={<CalendarPage />} />
           <Route path="/archive" element={<ArchivePage />} />
           <Route path="/about" element={<AboutPage />} />
-          { }
+          {/* NotFound route */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
+      {/* Global Chatbot floating button */}
+      <Chatbot />
     </TooltipProvider>
   </QueryClientProvider>
 );
